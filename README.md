@@ -99,3 +99,17 @@ Hasil APK akan berada di `build/app/outputs/flutter-apk/app-release.apk`.
 ## Lisensi & Batasan
 
 Aplikasi ini bersifat tidak resmi (*unofficial*) dan tidak berafiliasi dengan Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia. Seluruh data publik bersumber dari portal resmi PDDikti.
+
+---
+
+<!-- AUTO-UPDATE:START -->
+**⏰ Diperbarui pada:**
+- **WIB:** Kamis, 17 Desember 2026 17:20:00 WIB
+- **WITA:** Kamis, 17 Desember 2026 18:20:00 WITA
+- **WIT:** Kamis, 17 Desember 2026 19:20:00 WIT
+
+**💡 Kutipan Inspiratif:**
+> *"First, solve the problem. Then, write the code."* — John Johnson
+
+🤝 **Jangan lupa follow:** [Instagram @tams_kaisar](https://instagram.com/tams_kaisar) • [GitHub @codewithtama](https://github.com/codewithtama)
+<!-- AUTO-UPDATE:END -->
